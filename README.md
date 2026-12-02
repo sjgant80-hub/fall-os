@@ -165,6 +165,8 @@ fall-os is forked from [Thomas Frumkin](https://github.com/teslasolar)'s *assos*
 his permission, and built on the Konomi architecture he created — **Powered by the Konomi architecture,
 created by Thomas Frumkin** (the *assos* line, Konomi peer-to-peer behind the Mesh zone, the Regulus engine).
 
+Draws on Distributed Synthetic Intelligence (DSI): Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC — "NEXUS — Distributed Synthetic Intelligence: Architecture, Ethics, and the GEP-Native Mind," 2026. Open Defensive Prior Art (Creative Commons).
+
 The **Dreaming (Reflect)** zone draws on dream-state work Gary W. Floyd shared with the estate, built on with
 his permission:
 
